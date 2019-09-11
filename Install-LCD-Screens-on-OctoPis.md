@@ -35,8 +35,27 @@ This section is custom to our group's application. The goal is to automatically 
    `Boot Options > Console > Autologin`
 
 # Automatically Displaying WiFi IP Address
-This section is custom to our group's application. The goal is to display the IP address on the LCD screen to inform any user of the connection status. Later versions of this program will provide more relevant information.
+This section is custom to our group's application. The goal is to display the IP address on the LCD screen to inform any user of the connection status. Later versions of this program will provide more relevant information. We achieve this by modifying `.bashrc`
+
+1. **Move to the root directory and create the `showip` script**
+   ```
+   cd ~
+   sudo nano showip
+   ```
+
+2. **Place the following instructions in `showip`**
+   ```
+   clear
+   echo Show WLAN IP
+   ifconfig
 
 
+
+
+# References
+1. [Adafruit LCD Installation Guide](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi.pdf)
+1. [Raspbian Headless Autologin](https://raspberrypi.stackexchange.com/questions/48241/auto-login-in-jessie-how)
+1. [Modifying `.bashrc`](https://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up)
+1. [Displaying IP Address](https://learn.pimoroni.com/tutorial/raspberry-pi/finding-your-raspberry-pi)
 
 
