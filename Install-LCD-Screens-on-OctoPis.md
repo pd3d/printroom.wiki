@@ -23,7 +23,8 @@ The following instructions will guide you into the installation of a GPIO-based 
    > * Adafruit has automated the entire installation process and consolidated [this guide](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi.pdf) for support
 
 4. **Follow the prompts, selecting the proper LCD model and orientation**
-
+   > **NOTE:**
+   > * The program will reboot the Pi on its own!
 
 # Configure Automatic Login
 This section is custom to our group's application. The goal is to automatically login into the OS as the OctoPis wont be connected to mice, keyboards, or any other HIDs.
@@ -32,7 +33,9 @@ This section is custom to our group's application. The goal is to automatically 
 
    `sudo raspi-config`
 
-   `Boot Options > Console > Autologin`
+   `Boot Options > Desktop CLI > Console Autologin`
+
+# Configure Keyboard Language to English (US)
 
 # Automatically Displaying WiFi IP Address
 This section is custom to our group's application. The goal is to display the IP address on the LCD screen to inform any user of the connection status. Later versions of this program will provide more relevant information. We achieve this by modifying `.bashrc`
