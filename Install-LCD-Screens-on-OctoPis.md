@@ -47,10 +47,10 @@ This section is custom to our group's application. The goal is to display the IP
    ```
    clear
    echo Show WLAN IP
-   ifconfig
+   ifconfig wlan0 | grep inet | awk '{ print $2 }'
+   ```
 
-
-
+---
 
 # References
 1. [Adafruit LCD Installation Guide](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi.pdf)
