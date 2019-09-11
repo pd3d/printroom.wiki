@@ -50,6 +50,14 @@ This section is custom to our group's application. The goal is to display the IP
    ifconfig wlan0 | grep inet | awk '{ print $2 }'
    ```
 
+3. **Modify `.bashrc` to include `showip`**
+   
+   1. Open the script to edit `sudo nano .bashrc`
+   2. Scroll down to the bottom of the file and add `sh ./showip`
+   3. Save and close!
+
+4. **Reboot!**
+
 ---
 
 # References
