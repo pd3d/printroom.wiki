@@ -29,7 +29,9 @@ The following instructions will guide you into the installation of a GPIO-based 
 This section is custom to our group's application. The goal is to automatically login into the OS as the OctoPis wont be connected to mice, keyboards, or any other HIDs.
 
 1. **Using Raspian Configuration**
+
    `sudo raspi-config`
+
    `Boot Options > Console > Autologin`
 
 # Automatically Displaying WiFi IP Address
