@@ -33,7 +33,7 @@ This section is custom to our group's application. The goal is to automatically 
 
    `sudo raspi-config`
 
-   `Boot Options > Desktop CLI > Console Autologin`
+   `Boot Options > Desktop / CLI > Console Autologin`
 
 # Configure Keyboard Language to English (US)
 
