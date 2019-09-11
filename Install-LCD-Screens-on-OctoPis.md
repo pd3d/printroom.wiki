@@ -37,6 +37,12 @@ This section is custom to our group's application. The goal is to automatically 
 
 # Configure Keyboard Language to English (US)
 
+`sudo raspi-config`
+
+`Localisation Options > Change Keyboard Layout`
+
+...work in progress
+
 # Automatically Displaying WiFi IP Address
 This section is custom to our group's application. The goal is to display the IP address on the LCD screen to inform any user of the connection status. Later versions of this program will provide more relevant information. We achieve this by modifying `.bashrc`
 
